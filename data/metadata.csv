@@ -1,0 +1,11 @@
+filename,author,doc_date,access_level,section,version_group,status
+1_onboarding/01_first_week.txt,HR,2025-02-15,public,1_onboarding,,active
+1_onboarding/02_workstation_setup.pdf,IT,2025-02-10,public,1_onboarding,,active
+2_security/01_security_policy_2023.txt,Служба информационной безопасности,2023-06-01,public,2_security,password_policy,
+2_security/02_security_policy_2025.txt,Служба информационной безопасности,2025-02-20,public,2_security,password_policy,
+3_engineering/01_engineering_standards.md,Инженерное направление,2025-01-12,public,3_engineering,,active
+3_engineering/02_release_process.docx,Инженерное направление,2025-02-20,public,3_engineering,,active
+4_people/01_benefits_and_learning.txt,HR,2025-02-01,public,4_people,,active
+4_people/02_leave_and_hybrid_work.docx,HR,2025-02-05,public,4_people,,active
+5_it_support/01_equipment_policy.docx,IT,2025-02-08,public,5_it_support,,active
+5_it_support/02_it_support_faq.md,IT,,public,5_it_support,,active

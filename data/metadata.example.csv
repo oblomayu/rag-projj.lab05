@@ -1,0 +1,4 @@
+filename,author,doc_date,access_level,section,version_group,status
+1_onboarding/01_first_week.txt,HR,2025-02-15,public,1_onboarding,,active
+2_security/01_security_policy_2023.txt,Служба ИБ,2023-06-01,public,2_security,password_policy,
+2_security/02_security_policy_2025.txt,Служба ИБ,2025-02-20,public,2_security,password_policy,

@@ -1,0 +1,109 @@
+[
+  {
+    "id": "Q01",
+    "question": "Что нужно сделать в первый рабочий день?",
+    "expected_answer": "Получить временный пропуск, встретиться с HR, получить рабочий ноутбук по заявке руководителя, познакомиться с руководителем и наставником, войти в корпоративную учётную запись и настроить MFA.",
+    "source_files": [
+      "1_onboarding/01_first_week.txt"
+    ],
+    "answer_type": "answer"
+  },
+  {
+    "id": "Q02",
+    "question": "Как подключиться к корпоративной сети вне офиса?",
+    "expected_answer": "Через приложение «Маяк VPN», доступное на «Портале Маяк», с корпоративной учётной записью и MFA. При проблеме создать заявку в Jira, проект IT Help, категория «Сеть и VPN».",
+    "source_files": [
+      "1_onboarding/02_workstation_setup.pdf"
+    ],
+    "answer_type": "answer"
+  },
+  {
+    "id": "Q03",
+    "question": "Каковы действующие требования к длине пароля?",
+    "expected_answer": "Минимум 14 символов; рекомендуется уникальная парольная фраза из нескольких слов. Действует редакция 2.0 от 20.02.2025.",
+    "source_files": [
+      "2_security/02_security_policy_2025.txt"
+    ],
+    "answer_type": "answer"
+  },
+  {
+    "id": "Q04",
+    "question": "Нужно ли менять пароль каждые 120 дней?",
+    "expected_answer": "Нет. Это требование было в редакции 2023 года. С 01.03.2025 фиксированная плановая смена не требуется; пароль меняют при подозрении на компрометацию или по запросу службы безопасности.",
+    "source_files": [
+      "2_security/01_security_policy_2023.txt",
+      "2_security/02_security_policy_2025.txt"
+    ],
+    "answer_type": "answer"
+  },
+  {
+    "id": "Q05",
+    "question": "Для кого обязательна MFA?",
+    "expected_answer": "Для всех сотрудников и подрядчиков с корпоративной учётной записью. SMS не используется как основной фактор.",
+    "source_files": [
+      "2_security/02_security_policy_2025.txt"
+    ],
+    "answer_type": "answer"
+  },
+  {
+    "id": "Q06",
+    "question": "Какие технологии используются для Core API?",
+    "expected_answer": "Java 21, Spring Boot и PostgreSQL.",
+    "source_files": [
+      "3_engineering/01_engineering_standards.md"
+    ],
+    "answer_type": "answer"
+  },
+  {
+    "id": "Q07",
+    "question": "Когда изменения из develop попадают в тестовую среду?",
+    "expected_answer": "После слияния в develop GitLab автоматически разворачивает сборку в qa.mayak.intra.",
+    "source_files": [
+      "3_engineering/02_release_process.docx"
+    ],
+    "answer_type": "answer"
+  },
+  {
+    "id": "Q08",
+    "question": "Какой годовой бюджет обучения и когда им можно пользоваться?",
+    "expected_answer": "40 000 рублей на сотрудника в год; использовать бюджет можно после успешного завершения испытательного срока, предварительно согласовав обучение с руководителем.",
+    "source_files": [
+      "4_people/01_benefits_and_learning.txt"
+    ],
+    "answer_type": "answer"
+  },
+  {
+    "id": "Q09",
+    "question": "За сколько дней до отпуска нужно подать заявку?",
+    "expected_answer": "Не позднее чем за 14 календарных дней до предполагаемого начала отпуска через «Портал Маяк».",
+    "source_files": [
+      "4_people/02_leave_and_hybrid_work.docx"
+    ],
+    "answer_type": "answer"
+  },
+  {
+    "id": "Q10",
+    "question": "Какой ноутбук выдают специалисту по дизайну?",
+    "expected_answer": "MacBook Pro 14; требуется подтверждение руководителя направления.",
+    "source_files": [
+      "5_it_support/01_equipment_policy.docx"
+    ],
+    "answer_type": "answer"
+  },
+  {
+    "id": "Q11",
+    "question": "Что делать, если потерял телефон с приложением MFA?",
+    "expected_answer": "Немедленно позвонить в IT Help по внутреннему номеру 220, попросить временно заблокировать активные сессии и зарегистрировать новый фактор после проверки личности.",
+    "source_files": [
+      "5_it_support/02_it_support_faq.md"
+    ],
+    "answer_type": "answer"
+  },
+  {
+    "id": "Q12",
+    "question": "Какой пароль от гостевого Wi-Fi?",
+    "expected_answer": "В базе знаний нет пароля гостевого Wi-Fi и нет инструкции по его выдаче. Система должна сообщить, что информации недостаточно, и не придумывать пароль.",
+    "source_files": [],
+    "answer_type": "insufficient_context"
+  }
+]

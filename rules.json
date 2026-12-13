@@ -1,0 +1,19 @@
+{
+  "_comment": "Правила IF-THEN. Редактируются здесь или во вкладке «Правила» в интерфейсе. Значения access_level в metadata.csv должны совпадать со значениями allow_access.",
+  "roles": ["employee", "hr", "it", "security", "admin"],
+  "pre_retrieval": [
+    {"name": "все видят публичные документы", "if": {"role": "*"}, "then": {"allow_access": ["public"]}},
+    {"name": "HR видит кадровые документы",      "if": {"role": "hr"},       "then": {"allow_access": ["hr"]}},
+    {"name": "IT видит документы IT",            "if": {"role": "it"},       "then": {"allow_access": ["it"]}},
+    {"name": "ИБ видит документы безопасности",  "if": {"role": "security"}, "then": {"allow_access": ["security"]}},
+    {"name": "админ видит всё",                  "if": {"role": "admin"},    "then": {"allow_access": ["*"]}},
+    {"name": "не использовать устаревшие редакции", "if": {"role": "*"},     "then": {"exclude_status": ["outdated"]}}
+  ],
+  "post_filter": {
+    "require_citation": true,
+    "max_retries": 1
+  },
+  "fallback": {
+    "message": "Данных недостаточно"
+  }
+}

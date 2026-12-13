@@ -1,0 +1,5 @@
+[server]
+enableStaticServing = true      # нужно, чтобы ссылки на источники (static/raw/...) открывались в браузере
+
+[browser]
+gatherUsageStats = false
